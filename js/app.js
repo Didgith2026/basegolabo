@@ -422,7 +422,7 @@
       if (c["Établissement"] >= 0 && l[c["Établissement"]]) e.etab = l[c["Établissement"]].trim();
       const faites = +l[c.Faites] || 0, vert = +l[c.Justes] || 0, jaune = +l[c.Erreurs] || 0;
       const note = Number.isNaN(nombre(l[c["Note /20"]])) ? (faites ? Math.round((vert / faites) * 200) / 10 : 0) : nombre(l[c["Note /20"]]);
-      const r = { faites, vert, jaune, note, essais: +l[c["Séries"]] || 0, cours: +l[c["Cours lus"]] || 0, date: (l[c.Date] || "").trim() };
+      const r = { faites, vert, jaune, note, essais: +l[c["Séries"]] || 0, cours: +(l[c["Cours lus"]] ?? l[col("Aides lues")]) || 0, date: (l[c.Date] || "").trim() };
       const ancien = e.resultats[code];
       if (!ancien || (r.date || "") >= (ancien.date || "")) { e.resultats[code] = r; n++; }
     }
