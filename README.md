@@ -28,8 +28,8 @@ Démarrage → code d'accès (s'il y en a un) → identification → charte → 
 
 Le suivi des élèves est lié au numéro de question (thème × 100 + ordre).
 
-## Avant une mise en ligne (non faite)
+## En ligne
 
-- Créer un dépôt GitHub (nom prévu : `basegolabo`, à vérifier dans `outils\publier.ps1` et `outils\google_sheet.gs`).
-- Ajouter les crédits des photos sous licence libre des cours, et vérifier l'origine des autres photos.
-- Vérifier ce que l'établissement autorise pour les noms des élèves (RGPD).
+Site : https://didgith2026.github.io/basegolabo/
+Pour publier une modification ou de nouveaux codes d'accès : `Publier sur GitHub.bat`.
+Crédits des photos sous licence libre : `credits.html`.
